@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Leave Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Leave Management System</h2>
+
+<div class="container">
+
+    <!-- Login -->
+    <div id="loginDiv">
+        <h3>Login</h3>
+
+        <label>Username</label><br>
+        <input type="text" id="username" placeholder="Enter Username" required><br>
+
+        <label>Password</label><br>
+        <input type="password" id="password" placeholder="Enter Password" required><br>
+
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" style="display:none;">
+
+        <h3>Welcome, <span id="user"></span> 👋</h3>
+
+        <hr>
+
+        <h4>Apply Leave</h4>
+        <label>Name</label><br>
+        <input type="text" id="name" placeholder="Enter Your Name" required><br>
+
+        <label>Leave Type</label><br>
+        <input type="text" id="type" placeholder="e.g Sick / Casual"><br>
+
+        <label>From Date</label><br>
+        <input type="date" id="from"><br>
+
+        <label>To Date</label><br>
+        <input type="date" id="to"><br>
+
+        <label>Reason</label><br>
+        <input type="text" id="reason" placeholder="Enter reason"><br>
+
+        <button onclick="applyLeave()">Apply Leave</button>
+
+        <hr>
+
+        <h4>Your Leaves</h4>
+        <div id="leaveList"></div>
+
+        <br>
+
+        <!-- New Features -->
+        <button onclick="downloadPDF()">📄 Download PDF</button>
+        <button onclick="logout()">🚪 Logout</button>
+
+    </div>
+
+</div>
+
+<!-- jsPDF for PDF download -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- Your JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

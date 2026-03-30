@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 0;
+}
+
+/* Center container */
+.container {
+    background: white;
+    padding: 25px;
+    width: 320px;
+    margin: 80px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Inputs */
+input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4facfe;
+    box-shadow: 0 0 5px #4facfe;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #4facfe;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #007bff;
+}
+
+/* Leave cards */
+#leaveList div {
+    background: #f9f9f9;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border-left: 5px solid #4facfe;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    color: #333;
+    display: block;
+    text-align: left;
+    margin-top: 5px;
+}
+
+/* Divider */
+hr {
+    margin: 15px 0;
+}
+
+/* Small screens */
+@media (max-width: 400px) {
+    .container {
+        width: 90%;
+    }
+}
